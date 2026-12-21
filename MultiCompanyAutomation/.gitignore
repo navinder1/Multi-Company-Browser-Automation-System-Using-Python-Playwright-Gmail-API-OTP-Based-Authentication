@@ -1,0 +1,5 @@
+credentials.json
+token.json
+*/browser_profile/
+__pycache__/
+*.pyc
